@@ -1,0 +1,6 @@
+{
+  "name": "Protecno Networks — FAQ y Asistente Virtual",
+  "description": "Centro de preguntas frecuentes y asistente virtual inteligente basado en Gemini y SQLite para clientes y prospectos de Protecno Networks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
